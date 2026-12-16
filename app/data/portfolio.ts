@@ -10,7 +10,7 @@ export const PORTFOLIO = {
 
   // ─── UPDATE YOUR AVATAR URL HERE ───────────────────────────────────────────
   avatar:
-    "https://images.pexels.com/photos/37094968/pexels-photo-37094968.jpeg",
+    "/earnest.jpg",
   // ───────────────────────────────────────────────────────────────────────────
 
   // ─── UPDATE YOUR CV GOOGLE DRIVE LINK HERE ─────────────────────────────────
